@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReliefGoodsTrackingDesign_Amora", "ReliefGoodsTrackingDesign_Amora\ReliefGoodsTrackingDesign_Amora.csproj", "{385D5971-F622-4292-A52A-7371DF51A3A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{385D5971-F622-4292-A52A-7371DF51A3A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{385D5971-F622-4292-A52A-7371DF51A3A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{385D5971-F622-4292-A52A-7371DF51A3A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{385D5971-F622-4292-A52A-7371DF51A3A2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D9AAE831-D8BC-4721-99FD-6998CBEEEC03}
+	EndGlobalSection
+EndGlobal
